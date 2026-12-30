@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "device": "MetaX C500",
+  "visible_vram_bytes": 68283269120,
+  "framework": "2.8.0+metax3.3.0.2",
+  "maca_version": "3.3.0.15",
+  "patch_sha256": "aa926c1cc8657c23bb907e24c59d4e10e7d3cb22169e1bd297658192c913b27f",
+  "fixture_sha256": "213bd8a197723f2529ee8776706f1f53beb02d38e9d4d553d841382d755f6492",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "checks": {
+    "explicit_maca_device": {
+      "passed": true,
+      "peak_allocated_bytes": 225426432
+    },
+    "embedding_cpu_gpu_parity": {
+      "passed": true,
+      "max_abs_error": 1.6205012798309326e-07
+    },
+    "retrieval_top1": {
+      "passed": true,
+      "cpu": [
+        2,
+        0,
+        1
+      ],
+      "maca": [
+        2,
+        0,
+        1
+      ]
+    },
+    "batched_order_and_normalization": {
+      "passed": true
+    },
+    "invalid_device_rejection": {
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository_url": "https://github.com/huggingface/sentence-transformers",
+    "commit": "dfcbbd93056c6292ee6a245c0740683a270df0b1",
+    "license": "Apache-2.0"
+  },
+  "evaluator": "evaluate.py",
+  "result": "evaluation.json",
+  "command": "git -C \"$UPSTREAM\" apply \"$DELIVERY/migration.patch\"\nMACA_HOME=/opt/maca MACA_PATH=/opt/maca HF_HUB_OFFLINE=1 \\\n  python \"$DELIVERY/evaluate.py\" --source \"$UPSTREAM\" --model \"$MODEL\" --out evaluation.json",
+  "fixtures": [
+    {
+      "type": "retrieval_fixture",
+      "path": "retrieval-fixture.json",
+      "queries": 3,
+      "documents": 4,
+      "expected_top1": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "type": "model",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "file_manifest": "model-files.json"
+    }
+  ],
+  "cases": [
+    {
+      "id": "explicit_maca_device",
+      "en": "The returned tensor and model are on C500 and GPU memory allocation is observed.",
+      "zh": "返回张量与模型均在 C500 上，并观测到显存分配。"
+    },
+    {
+      "id": "embedding_cpu_gpu_parity",
+      "en": "All finite 384-dimensional embeddings agree with CPU at atol=5e-4 and rtol=2e-3.",
+      "zh": "384 维有限向量按 atol=5e-4、rtol=2e-3 与 CPU 对齐。"
+    },
+    {
+      "id": "retrieval_top1",
+      "en": "CPU and MACA return the same expected top-1 indices [2, 0, 1].",
+      "zh": "CPU 与 MACA 的 top-1 均为预期下标 [2, 0, 1]。"
+    },
+    {
+      "id": "batched_order_and_normalization",
+      "en": "Batch sizes 1 and 2 preserve output order and normalization.",
+      "zh": "batch size 为 1 和 2 时输出保持顺序和归一化。"
+    },
+    {
+      "id": "invalid_device_rejection",
+      "en": "Malformed and unavailable MetaX ordinals are rejected.",
+      "zh": "拒绝格式错误及当前不可用的设备编号。"
+    }
+  ]
+}

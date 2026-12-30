@@ -1,0 +1,8 @@
+{
+  "queries": ["How can I reset a forgotten password?", "What does a solar panel generate?", "Where are sea turtles found?"],
+  "documents": ["Photovoltaic solar panels convert sunlight into electricity.", "Sea turtles live in warm oceans around the world.", "Use the password reset link to recover access to your account.", "The restaurant offers fresh pasta and a seasonal menu."],
+  "expected_top1": [2, 0, 1],
+  "embedding_dimension": 384,
+  "atol": 0.0005,
+  "rtol": 0.002
+}

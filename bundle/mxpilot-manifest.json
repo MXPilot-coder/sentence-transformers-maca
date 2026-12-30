@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "run_id": "sentence-transformers-maca-20261126",
+  "source": {
+    "repository_url": "https://github.com/huggingface/sentence-transformers",
+    "commit": "dfcbbd93056c6292ee6a245c0740683a270df0b1",
+    "license": "Apache-2.0"
+  },
+  "evidence": {
+    "execution": "direct_ssh",
+    "status": "measured",
+    "outcome": "passed",
+    "device": "MetaX C500",
+    "maca_version": "3.3.0.15",
+    "framework_version": "2.8.0+metax3.3.0.2",
+    "checks_passed": 5
+  },
+  "files": [
+    {
+      "path": "evaluation.json",
+      "kind": "correctness_report",
+      "sha256": "91b8c528decc08df971d872c3838dc5c7d44f4eb22f6f5240b9f8b71c3f8e395",
+      "size_bytes": 911
+    },
+    {
+      "path": "LICENSE",
+      "kind": "license",
+      "sha256": "624b030fd62b8b989dd502d5bb6322cbc0dbb524ab9c9708f32efe33d7275735",
+      "size_bytes": 11338
+    },
+    {
+      "path": "REPORT.md",
+      "kind": "report",
+      "sha256": "e8c0189a392f7d224a5abfe64f71f0c1a9346389b5c26dfb0db32c44c3514b43",
+      "size_bytes": 595
+    },
+    {
+      "path": "sentence_transformers/SentenceTransformer.py",
+      "kind": "source_code",
+      "sha256": "62d048a980639d380f944bdf5ad001edb4187adbdc7ed2a57e70b1dd7bcdc8f8",
+      "size_bytes": 126418
+    },
+    {
+      "path": "migration.patch",
+      "kind": "source_diff",
+      "sha256": "aa926c1cc8657c23bb907e24c59d4e10e7d3cb22169e1bd297658192c913b27f",
+      "size_bytes": 2860
+    },
+    {
+      "path": "evaluate.py",
+      "kind": "source_code",
+      "sha256": "bca04119a0d6458e9b573f55ca9fe6d2e581dc7795b74caf04ea19f6e6f89771",
+      "size_bytes": 4367
+    },
+    {
+      "path": "model-files.json",
+      "kind": "manifest",
+      "sha256": "5fba618d6c29fec0e9f9e3aea8504fbc65184ef3b086213361a3cb6a62f54c04",
+      "size_bytes": 1106
+    },
+    {
+      "path": "retrieval-fixture.json",
+      "kind": "manifest",
+      "sha256": "213bd8a197723f2529ee8776706f1f53beb02d38e9d4d553d841382d755f6492",
+      "size_bytes": 482
+    },
+    {
+      "path": "README.md",
+      "kind": "documentation",
+      "sha256": "f011154725ecbe9f8a6a40ae7dc26869a008ff72ecc821d64acfc1f5b8e3082a",
+      "size_bytes": 910
+    },
+    {
+      "path": "README.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "74190e684eee4eba8f7ecb11d9a7be220d85abe7ae48e3f7b9856612424e4636",
+      "size_bytes": 871
+    },
+    {
+      "path": "EVALUATION.md",
+      "kind": "documentation",
+      "sha256": "48831b556d15b6a87794931f5a4de2494efcbc05225222f8843266fedf3ad986",
+      "size_bytes": 1646
+    },
+    {
+      "path": "EVALUATION.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "841442c982fb3cd475f8734a1a15255b0992dd9e6bbeea2e7a52b1373ffb331b",
+      "size_bytes": 1556
+    },
+    {
+      "path": "test-suite.json",
+      "kind": "manifest",
+      "sha256": "1211a5326236062cb57e981382f35a53776192a2f08e1cd88bb23466331731ab",
+      "size_bytes": 1982
+    }
+  ],
+  "manifest_sha256": "e3648aa2ebb307a4bd0490023f9a36d2fe647fe477677fd9e59a4d2610bb3aaf"
+}
